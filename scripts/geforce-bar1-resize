@@ -69,6 +69,7 @@ LABELS=(
 	"10de:2206/10de:146d 0x610 9 615.71.09 verified"
 	"10de:1f0a/1462:8121 0x610 6 620.70.06 verified"
 	"10de:2204/1458:403b 0x610 9 615.71.09 reported"
+	"10de:1eb1/1028:12a0 0x610 7 615.71.09 reported"
 	"10de:220a/19da:b612 resize 8 580.178.04 verified"
 	"10de:220a/19da:b612 0x610 8 580.178.04 verified"
 	"10de:2702/19da:4702 resize 8 615.71.09 verified"
